@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Game portfolio </title>
+  
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kuppan's Game Portfolio</title>
+  <meta name="description" content="Portfolio website showcasing Kuppan's games, projects, and interests." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0f14;--panel:#0f1620;--text:#e6edf3;--muted:#96a2b4;--brand:#6bdcff;--accent:#7cf57c;--danger:#ff6b6b;--ring:#6bdcff55;
+      --card:#0e141d;--border:#1d2837;--chip:#162232;--shadow:0 10px 30px rgba(0,0,0,.35);
+    }
+    @media (prefers-color-scheme: light){
+      :root{--bg:#f6f8fb;--panel:#ffffff;--card:#ffffff;--text:#0b1220;--muted:#4a5568;--brand:#0ea5e9;--accent:#0bb67d;--border:#e5e7eb;--chip:#eef6ff}
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font:16px/1.6 Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif;background:var(--bg);color:var(--text)}
+    a{color:var(--brand);text-decoration:none}
+    a:hover{opacity:.9}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    header{position:sticky;top:0;z-index:50;background:linear-gradient(180deg,var(--bg),transparent)}
+    nav{display:flex;gap:14px;align-items:center;justify-content:space-between;padding:12px 0}
+    .brand{display:flex;gap:10px;align-items:center;font-weight:800}
+    .brand .logo{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));box-shadow:var(--shadow)}
+    .nav-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+
+    .card{background:var(--card);border:1px solid var(--border);border-radius:18px;box-shadow:var(--shadow)}
+    .grid{display:grid;gap:18px}
+    .grid.cols-3{grid-template-columns:repeat(3,1fr)}
+    @media (max-width:900px){.grid.cols-3{grid-template-columns:1fr 1fr}}
+    @media (max-width:640px){.grid.cols-3{grid-template-columns:1fr}}
+
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:12px;border:1px solid var(--border);background:var(--panel);color:var(--text);cursor:pointer}
+    .btn.primary{background:linear-gradient(135deg,var(--brand),var(--accent));color:#001018;font-weight:700}
+
+    .hero{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center;padding:20px}
+    .hero img{width:100%;border-radius:14px;border:1px solid var(--border)}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin-top:12px}
+    .gallery img{width:100%;border-radius:12px;border:1px solid var(--border)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand"><span class="logo"></span> <span>Kuppan's Game Portfolio</span></div>
+        <div class="nav-actions">
+          <a class="btn" href="#about">About</a>
+          <a class="btn" href="#catalog">Games</a>
+          <a class="btn primary" href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card" style="padding:22px" id="about">
+      <h1>Hi, I'm Kuppan 👋</h1>
+      <p style="color:var(--muted)">I am pursuing <strong>BSc Computer Science with Data Science</strong> at <strong>Tagore College of Arts and Science</strong>. I love computer science, technology, and gaming. This portfolio highlights some of my favorite games.</p>
+    </section>
+
+    <section id="catalog" style="margin-top:16px">
+      <h2>🎮 Game Showcase</h2>
+
+      <!-- Extreme Car Driving Simulator -->
+      <section class="card" style="margin-top:16px;padding:20px">
+        <div class="hero">
+          <div class="hero-text">
+            <h2>Extreme Car Driving Simulator</h2>
+            <p>High-octane free driving sandbox with realistic physics, stunt ramps, drift challenges, and a dynamic traffic system.</p>
+            <button class="btn more-info">More Info</button>
+          </div>
+          <img src="https://uploads.onecompiler.io/43ubnaxqj/43umsfn6z/1000131500.jpg" alt="Extreme Car Driving Simulator">
+        </div>
+        <div class="details" style="display:none; margin-top:12px;">
+          <div class="gallery">
+            <img src="https://uploads.onecompiler.io/43ubnaxqj/43umsfn6z/1000131497.jpg">
+            <img src="https://uploads.onecompiler.io/43ubnaxqj/43umsfn6z/1000131496.jpg">
+            <img src="https://uploads.onecompiler.io/43ubnaxqj/43umsfn6z/1000131495.jpg">
+          </div>
+          <p style="margin-top:10px"><a class="btn primary" href="https://play.google.com/store/search?q=Extreme%20Car%20Driving%20Simulator&c=apps" target="_blank">Google Play</a></p>
+        </div>
+      </section>
+
+      <!-- Rope Hero: Vice Town -->
+      <section class="card" style="margin-top:16px;padding:20px">
+        <div class="hero">
+          <div class="hero-text">
+            <h2>Rope Hero: Vice Town</h2>
+            <p>Open-world action adventure where you become a super-powered rope hero fighting crime — or causing chaos — in Vice Town.</p>
+            <button class="btn more-info">More Info</button>
+          </div>
+          <img src="https://uploads.onecompiler.io/43ubnaxqj/43umnsfeu/1000131487.jpg" alt="Rope Hero: Vice Town">
+        </div>
+        <div class="details" style="display:none; margin-top:12px;">
+          <div class="gallery">
+            <img src="https://uploads.onecompiler.io/43ubnaxqj/43umnsfeu/1000131484.jpg">
+            <img src="https://uploads.onecompiler.io/43ubnaxqj/43umnsfeu/1000131482.jpg">
+            <img src="https://uploads.onecompiler.io/43ubnaxqj/43umnsfeu/1000131483.jpg">
+          </div>
+          <p style="margin-top:10px"><a class="btn primary" href="https://play.google.com/store/apps/details?id=com.mgc.RopeHero.ViceTown" target="_blank">Google Play</a></p>
+        </div>
+      </section>
+
+      <!-- Dragon Ball Legends -->
+      <section class="card" style="margin-top:16px;padding:20px">
+        <div class="hero">
+          <div class="hero-text">
+            <h2>DRAGON BALL LEGENDS</h2>
+            <p>Build your squad of DB characters and battle in real‑time, card‑based 3D combat. Dodge, chain combos, and unleash cinematic ultimates.</p>
+            <button class="btn more-info">More Info</button>
+          </div>
+          <img src="https://uploads.onecompiler.io/43ubnaxqj/43uqsp62y/DBL_SB2_1080x2040_02_EN_01.png" alt="Dragon Ball Legends">
+        </div>
+        <div class="details" style="display:none; margin-top:12px;">
+          <div class="gallery">
+            <img src="https://uploads.onecompiler.io/43ubnaxqj/43uqsp62y/unnam.jpg">
+            <img src="https://uploads.onecompiler.io/43ubnaxqj/43uqsp62y/unname.jpg">
+            <img src="https://uploads.onecompiler.io/43ubnaxqj/43uqsp62y/unnamed.jpg">
+          </div>
+          <p style="margin-top:10px"><a class="btn primary" href="https://play.google.com/store/apps/details?id=com.bandainamcoent.dblegends_ww" target="_blank">Google Play</a></p>
+        </div>
+      </section>
+
+    </section>
+
+    <section id="contact" class="card" style="padding:18px;margin-top:16px">
+      <h2>📬 Get in Touch</h2>
+      <p>Email: <a href="mailto:kuppan@example.com">kuppan@example.com</a></p>
+      <p>GitHub: <a href="https://github.com/your-username" target="_blank">github.com/your-username</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/" target="_blank">linkedin.com/in/your-handle</a></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <small>© <span id="yr"></span> Kuppan’s Game Portfolio.</small>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+
+    document.querySelectorAll(".more-info").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const details = btn.closest("section").querySelector(".details");
+        const isVisible = details.style.display === "block";
+        details.style.display = isVisible ? "none" : "block";
+        btn.textContent = isVisible ? "More Info" : "Hide Info";
+      });
+    });
+  </script>
+</body>
+</html>
+<!-- partial -->
+  
+</body>
+</html>
